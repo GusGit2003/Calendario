@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <Spinner
+        android:id="@+id/cmbMeses"
+        android:layout_width="200dp"
+        android:layout_height="50dp"/>
+    <LinearLayout
+        android:id="@+id/linearLayoutMeses"
+        android:orientation="vertical"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_toRightOf="@+id/cmbMeses">
+        <ImageView
+            android:id="@+id/aumentarMes"
+            android:layout_width="25dp"
+            android:layout_height="25dp"
+            android:src="@drawable/baseline_keyboard_arrow_up_24"/>
+        <ImageView
+            android:id="@+id/disminuirMes"
+            android:layout_width="25dp"
+            android:layout_height="25dp"
+            android:src="@drawable/baseline_keyboard_arrow_down_24"/>
+    </LinearLayout>
+
+    <TextView
+        android:id="@+id/txtAnio"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_toRightOf="@+id/linearLayoutMeses"
+        android:text="Anio"
+        android:layout_marginTop="15dp"
+        android:layout_marginLeft="70dp"/>
+    <LinearLayout
+        android:id="@+id/linearLayoutAnio"
+        android:orientation="vertical"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_toRightOf="@+id/txtAnio">
+        <ImageView
+            android:id="@+id/aumentarAnio"
+            android:layout_width="25dp"
+            android:layout_height="25dp"
+            android:src="@drawable/baseline_keyboard_arrow_up_24"/>
+        <ImageView
+            android:id="@+id/disminuirAnio"
+            android:layout_width="25dp"
+            android:layout_height="25dp"
+            android:src="@drawable/baseline_keyboard_arrow_down_24"/>
+    </LinearLayout>
+
+    <com.example.avendanoguevaragustavoadolfo_parcial2ej1.CLienzo
+        android:id="@+id/ctrlLienzo"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/cmbMeses"
+        android:layout_alignParentRight="true"/>
+
+</RelativeLayout>
